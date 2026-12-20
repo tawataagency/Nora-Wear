@@ -1,0 +1,8 @@
+{
+  "name": "نُورا",
+  "description": "پیش‌نمایش فروشگاه اینترنتی نُورا—فروش آنلاین انواع شال",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
